@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- css link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- icon link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <title>Portfolio-Website</title>
+</head>
+
+<body>
+    <div class="main">
+        <header>
+            <div class="logo">
+                <i class='bx bx-laptop'></i> Claudio
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#proyectos">Portafolio</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="menu" id="menu">
+                <i class='bx bx-menu'></i>
+            </div>
+        </header>
+
+        <!-- Hero / Inicio -->
+        <div class="hero" id="inicio">
+            <div class="left">
+                <h3>HELLO</h3>
+                <h1><span>I'm</span> Claudio</h1>
+                <h1>a <span>Full Stack JAVA Developer</span></h1>
+                <p>
+                    Soy un apasionado del desarrollo de software con especial interés en Java y el ecosistema web.
+                    Actualmente, estoy realizando un bootcamp donde estoy adquiriendo habilidades en programación,
+                    resolución de problemas y desarrollo de aplicaciones. Me motiva aprender nuevas tecnologías y
+                    mejorar mis habilidades técnicas para crecer en la industria IT.
+                </p>
+                <div class="btn">
+                    <a href="#contacto" class="btn1">Contrátame</a>
+                    <a href="#proyectos" class="btn2">Ver Portafolio</a>
+                </div>
+            </div>
+            <div class="right">
+                <img src="Designer.png" alt="image">
+            </div>
+        </div>
+        <!-- End hero section -->
+    </div>
+
+    <!-- Sobre mí Section -->
+    <section id="sobre-mi" class="about-section">
+        <h2>Sobre mí</h2>
+        <p>
+            Hola, soy Claudio, desarrollador Full Stack en formación, con foco en Java, Python y desarrollo web.
+            Tengo experiencia trabajando con frameworks como Spring Boot y Django, además de bases de datos
+            relacionales como PostgreSQL y MySQL.
+        </p>
+        <p>
+            Mi objetivo profesional es incorporarme a un equipo de desarrollo donde pueda aplicar mis conocimientos,
+            seguir aprendiendo buenas prácticas de ingeniería de software y aportar soluciones tecnológicas a
+            problemáticas reales de negocio.
+        </p>
+
+        <div class="skills-container">
+            <div class="skill-block">
+                <h3>Lenguajes</h3>
+                <ul>
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>HTML, CSS, JavaScript</li>
+                </ul>
+            </div>
+            <div class="skill-block">
+                <h3>Frameworks y Herramientas</h3>
+                <ul>
+                    <li>Spring Boot</li>
+                    <li>Django</li>
+                    <li>Bootstrap</li>
+                    <li>Git &amp; GitHub</li>
+                </ul>
+            </div>
+            <div class="skill-block">
+                <h3>Bases de datos</h3>
+                <ul>
+                    <li>PostgreSQL</li>
+                    <li>MySQL</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos Section -->
+    <section id="proyectos" class="projects-section">
+        <h2>Mis Proyectos</h2>
+        <p class="projects-intro">
+            A continuación presento algunos de mis productos digitales, cada uno orientado a resolver una problemática
+            real. En cada proyecto se indican los objetivos, las tecnologías utilizadas y el enlace al código fuente.
+        </p>
+
+        <div class="projects-container">
+            <!-- Proyecto 1 -->
+            <div class="project-card">
+                <img src="https://secuone.com.mx/landings/accesos_vehiculares/img/producto2_i3.jpg" alt="Proyecto 1">
+                <h3>Sistema Control Vehículos</h3>
+                <p><strong>Descripción:</strong> Sistema de software para el control de vehículos en un sistema de peaje.</p>
+                <p>
+                    La solución está basada en Programación Orientada a Objetos con Python e incluye modelado con
+                    diagramas de clases, implementación de clases y manipulación de datos mediante archivos CSV.
+                </p>
+
+                <p><strong>Objetivos resueltos:</strong></p>
+                <ul>
+                    <li>Registrar vehículos que ingresan y salen del peaje.</li>
+                    <li>Calcular montos a pagar según tipo de vehículo y horario.</li>
+                    <li>Generar reportes simples a partir de archivos CSV.</li>
+                </ul>
+
+                <p><strong>Tecnologías utilizadas:</strong></p>
+                <ul>
+                    <li>Python (POO)</li>
+                    <li>Archivos CSV para persistencia de datos</li>
+                    <li>Diagrama de clases UML como base del diseño</li>
+                </ul>
+
+                <div class="project-links">
+                    <a href="https://github.com/TU_USUARIO/control-vehiculos" target="_blank" class="btn-project">
+                        Ver código en GitHub
+                    </a>
+                    <a href="#" class="btn-project disabled">
+                        Demo (próximamente)
+                    </a>
+                </div>
+            </div>
+
+            <!-- Proyecto 2 -->
+            <div class="project-card">
+                <img src="https://cdn.prod.website-files.com/63063f5767021e2dd8b060dc/664f5e5b3889d70974f021da_automotora-virtual.webp" alt="Proyecto 2">
+                <h3>Tienda Virtual de Venta de Vehículos</h3>
+                <p><strong>Descripción:</strong> Aplicación web tipo e-commerce para la venta de vehículos.</p>
+                <p>
+                    Permite gestionar vehículos, registrarlos en una base de datos, clasificarlos y administrarlos
+                    mediante un panel de control. Incluye sistema de autenticación y roles de usuario.
+                </p>
+
+                <p><strong>Objetivos resueltos:</strong></p>
+                <ul>
+                    <li>Crear un catálogo de vehículos filtrable por categoría y características.</li>
+                    <li>Permitir el registro y autenticación de usuarios.</li>
+                    <li>Ofrecer un panel de administración para gestionar el stock de vehículos.</li>
+                </ul>
+
+                <p><strong>Tecnologías utilizadas:</strong></p>
+                <ul>
+                    <li>Python, Django</li>
+                    <li>HTML, CSS, Bootstrap</li>
+                    <li>Base de datos (por ejemplo, SQLite o PostgreSQL)</li>
+                </ul>
+
+                <div class="project-links">
+                    <a href="https://github.com/TU_USUARIO/tienda-vehiculos-django" target="_blank" class="btn-project">
+                        Ver código en GitHub
+                    </a>
+                    <a href="#" class="btn-project disabled">
+                        Demo en línea (próximamente)
+                    </a>
+                </div>
+            </div>
+
+            <!-- Proyecto 3 -->
+            <div class="project-card">
+                <img src="https://cercal.cl/wp-content/uploads/2023/11/DALL%C2%B7E-2023-11-03-16.15.38-Illustration-of-lab-equipment-being-calibrated-by-a-diverse-team-of-scientists-with-no-text-or-letters.-An-East-Asian-male-technician-is-using-precis.png" alt="Proyecto 3">
+                <h3>Gestión de Fabricación de Productos Farmacéuticos</h3>
+                <p><strong>Descripción:</strong> Sistema que simula la fabricación de productos farmacéuticos utilizando Django y PostgreSQL.</p>
+                <p>
+                    Se enfoca en la gestión de laboratorios, directores generales y productos, estableciendo
+                    restricciones y relaciones entre las entidades para asegurar la consistencia de los datos.
+                </p>
+
+                <p><strong>Objetivos resueltos:</strong></p>
+                <ul>
+                    <li>Registrar laboratorios y sus respectivos directores.</li>
+                    <li>Gestionar productos farmacéuticos y su información clave.</li>
+                    <li>Aplicar restricciones de integridad referencial en la base de datos.</li>
+                </ul>
+
+                <p><strong>Tecnologías utilizadas:</strong></p>
+                <ul>
+                    <li>Django</li>
+                    <li>PostgreSQL</li>
+                    <li>HTML, CSS</li>
+                </ul>
+
+                <div class="project-links">
+                    <a href="https://github.com/TU_USUARIO/fabricacion-farmaceutica" target="_blank" class="btn-project">
+                        Ver código en GitHub
+                    </a>
+                    <a href="#" class="btn-project disabled">
+                        Demo en línea (próximamente)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact section -->
+    <div class="contact-section" id="contacto">
+        <form class="contact-left" action="#" method="post">
+            <div class="contact-left-title">
+                <h2>Formulario de Contacto</h2>
+                <hr>
+            </div>
+            <input type="text" name="name" placeholder="NOMBRE" class="contact-inputs" required>
+            <input type="email" name="email" placeholder="EMAIL" class="contact-inputs" required>
+            <textarea name="message" placeholder="MENSAJE" class="contact-inputs" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+    <!-- End of contact section -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
